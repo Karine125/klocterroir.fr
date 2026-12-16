@@ -857,3 +857,6 @@ form.contact-form {
     background: var(--cream); padding: var(--space-3); border-bottom: 1px solid rgba(46,46,42,0.1); gap: var(--space-2);
   }
 }
+
+.inline-photo { max-width: 640px; margin: var(--space-4) auto 0; }
+.inline-photo img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
